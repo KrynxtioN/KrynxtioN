@@ -43,7 +43,6 @@
     </tr>
     <tr>
       <td align="left"><a href="https://github.com/KrynxtioN/Redfield-Roleplay">Redfield Roleplay</a></td>
-      <td align="left"><a href="https://github.com/KrynxtioN/Lobby-One">Lobby One</a></td>
     </tr>
   </table>
 
