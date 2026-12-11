@@ -8,25 +8,13 @@
       https://www.youtube.com/@THEREALKRYNXTION
     </a>
   </sub>
+  
+  <p>
+    <br>You can find and play my own games on my
+    <a href="https://bemydre4mdevelopment.itch.io">itch.io page</a>.
+  </p>
 
-  <!-- MY GAMES -->
-
-  <h1>My Games</h1>
-
-  <table align="center">
-    <tr>
-      <td align="left"><a href="https://bemydre4mdevelopment.itch.io/sir-pumpkin">Sir Pumpkin</a></td>
-            <td align="left"><a href="https://bemydre4mdevelopment.itch.io/crane-stacker">Crane Stacker</a></td>
-    </tr>
-    <tr>
-      <td align="left"><a href="https://bemydre4mdevelopment.itch.io/head-home">Head Home</a></td>
-            <td align="left"><a href="https://bemydre4mdevelopment.itch.io/head-home-2">Head Home 2</a></td>
-    </tr>
-  </table>
-
-  <!-- MTA GAMEMODES -->
-
-  <h1>My Multi Theft Auto Gamemodes</h1>
+  <h1>Multi Theft Auto Gamemodes</h1>
 
   <table align="center">
     <tr>
