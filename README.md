@@ -2,12 +2,6 @@
 
   <img src="KrynxtioN Studios.png" width="400" alt="BEMYDRE4M Development">
   <br>
-  <sub>
-    by KrynxtioN<br>
-    <a href="https://www.youtube.com/@THEREALKRYNXTION">
-      https://www.youtube.com/@THEREALKRYNXTION
-    </a>
-  </sub>
   
   <p>
     <br>You can find and play my own games on my
