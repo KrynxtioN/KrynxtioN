@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="BEMYDRE4MDevelopment_Logo.png" width="400" alt="BEMYDRE4M Development">
+  <img src="KrynxtioN Studios.png" width="400" alt="BEMYDRE4M Development">
   <br>
   <sub>
     by KrynxtioN<br>
